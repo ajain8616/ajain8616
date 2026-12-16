@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="Arihant-Developer-Banner.png" width="100%" alt="Arihant Jain - Android and Flutter Developer"/>
+<img src="Arihant Jain_ Android & Flutter Developer Banner.png" width="100%" alt="Arihant Jain - Android and Flutter Developer"/>
 
 # Hi, I'm Arihant Jain 👋
 
