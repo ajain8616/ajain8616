@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172333,100:027DFD&height=140&section=header&animation=fadeIn" width="100%" alt=""/>
+<img src="header.svg" width="100%" alt=""/>
 
-<img src="Arihant Jain_ Android & Flutter Developer Banner.png" width="100%" alt="Arihant Jain, Android and Flutter Developer"/>
+<img src="Arihant-Developer-Banner.png" width="100%" alt="Arihant Jain, Android and Flutter Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=027DFD&center=true&vCenter=true&width=600&lines=Software+Engineer;Flutter+%26+Android+Developer;Kotlin+%7C+Java+%7C+Dart;Turning+ideas+into+mobile+apps" alt="Software Engineer, Flutter and Android Developer"/>
 
@@ -109,6 +109,6 @@ Task planning, daily organisation and productivity tracking.
 <a href="https://www.hackerrank.com/profile/ajain8616"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
 <a href="https://www.hackerearth.com/@arihant142"><img src="https://img.shields.io/badge/HackerEarth-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:027DFD,100:172333&height=120&section=footer" width="100%" alt=""/>
+<img src="footer.svg" width="100%" alt=""/>
 
 </div>
