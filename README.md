@@ -102,12 +102,18 @@ Task planning, daily organisation and productivity tracking.
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ajain8616&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
 
+</div>
+
 ## 🤝 Find me elsewhere
+
+<div align="center">
 
 <a href="https://codepen.io/arihantjain"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/></a>
 <a href="https://leetcode.com/ajain8616/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 <a href="https://www.hackerrank.com/profile/ajain8616"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
 <a href="https://www.hackerearth.com/@arihant142"><img src="https://img.shields.io/badge/HackerEarth-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth"/></a>
+
+<br/><br/>
 
 <img src="footer.svg" width="100%" alt=""/>
 
