@@ -10,6 +10,7 @@
 <a href="https://www.linkedin.com/in/arihant-jain-aa2535232/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:jarihant2729@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.youtube.com/@ajain8616"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://github.com/ajain8616?tab=repositories"><img src="https://img.shields.io/badge/GitHub%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=ajain8616&label=Profile%20views&color=172333&style=flat" alt="Profile views"/>
 
@@ -38,17 +39,26 @@ I'm a Computer Science graduate who builds and publishes mobile apps with **Flut
 
 </div>
 
-## 🚀 Featured projects
+## 🚀 Featured projects & repositories
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🚖 Ridoo
-Ride booking, driver bidding and seat sharing, with driver verification, live tracking, online or cash payments and a wallet.
+Ride booking, driver bidding and seat sharing, with driver verification, live tracking, online or cash payments and a wallet. *(Play Store: Ridoo Driver)*
 
 `Flutter` `Firebase` `REST` `Razorpay`
 </td>
+<td width="50%" valign="top">
+
+### 💚 Ventoutt
+Mental health and wellness mobile app connecting young adults with licensed therapists, psychology professionals and empathetic listeners — serving **36,000+ users worldwide** on Google Play.
+
+`Flutter` `Mobile UI` `REST`
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 👁️ Vision Pro Plus
@@ -56,8 +66,6 @@ Interactive eye examinations and reading tests with voice recognition and prescr
 
 `Kotlin` `Firebase` `XML`
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🚗 VRUN
@@ -65,15 +73,30 @@ Vehicle rental and booking management with identity verification and real-time v
 
 `Kotlin` `XML` `REST`
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📰 Startupnews.fyi
+Flutter mobile application built end-to-end from UI implementation to API and feature integration.
+
+`Flutter` `Dart` `REST`
+</td>
 <td width="50%" valign="top">
 
 ### ⏱️ Let Me Focus
-Task planning, daily organisation and productivity tracking.
+Task planning, daily organisation and productivity tracking with Firebase-backed data management.
 
 `Kotlin` `Firebase` `XML`
 </td>
 </tr>
 </table>
+
+<div align="center">
+  <a href="https://github.com/ajain8616?tab=repositories">
+    <img src="https://img.shields.io/badge/Browse%20All%20GitHub%20Repositories-027DFD?style=for-the-badge&logo=github&logoColor=white" alt="Browse All GitHub Repositories"/>
+  </a>
+</div>
 
 ## 💼 Experience
 
@@ -83,24 +106,46 @@ Task planning, daily organisation and productivity tracking.
 | Software Engineer, Flutter & Android (client work) | Omrook Industries, Startupnews.fyi, Ventoutt, Pracharverse | Sep 2024 – Jan 2026 |
 | Software Development Trainee (part-time) | Sakhi Management Consulting | Jun 2022 – Jun 2024 |
 
-> 💚 Developed the mobile app for **Ventoutt**, a mental wellness platform serving 36,000+ users worldwide, published on Google Play.
-
 ## 🎓 Education and certifications
 
 - **B.Tech, Computer Science & Engineering**, Dev Bhoomi Group of Institutions, Dehradun (2020–2024)
 - Python Fundamentals and Programming, NASSCOM
 - Android Development Intern, Internsavy
 
-## 📊 GitHub activity
+## 📊 GitHub activity, streak & yearly history
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ajain8616&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ajain8616&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ajain8616&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajain8616&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=ajain8616&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ajain8616&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
+<br/><br/>
+
+<img width="100%" src="https://ghchart.rshah.org/027DFD/ajain8616" alt="Arihant's Yearly GitHub Contribution Chart"/>
+
+<br/><br/>
+
+<img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Year-wise Contribution History"/>
+
+<br/><br/>
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Yearly Contribution Graph"/>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajain8616/ajain8616/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ajain8616/ajain8616/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ajain8616/ajain8616/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
