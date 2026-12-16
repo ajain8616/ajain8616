@@ -1,42 +1,230 @@
-![MasterHead](https://github.com/ajain8616/ajain8616/blob/main/Arihant%20Android%20Card.png)
-<h1 align="center">Hi 👋, I'm Arihant Jain</h1>
-<h3 align="center">A passionate Android developer from India</h3>
-<img src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/coding-freak.gif" alt="Coding" align="right"  width="400">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ajain8616&label=Profile%20views&color=0e75b6&style=flat" alt="ajain8616" /> </p>
+<!-- ================= PROFILE HEADER ================= -->
 
-- 🔭 I’m currently working on **Activity Tracker Android App**
+<div align="center">
 
-- 🌱 I’m currently learning **Android,Java,Kotlin,Web_Development,React Js etc.**
+<img src="Arihant-Developer-Banner.png" width="100%" alt="Arihant Jain - Android and Flutter Developer"/>
 
-- 👯 I’m looking to collaborate on **Android Development Projects**
+# Hi, I'm Arihant Jain 👋
 
-- 🤝 I’m looking for help with **Android Development Projects**
+### Android & Flutter Developer | Kotlin | Java | Flutter | Dart
 
-- 👨‍💻 All of my projects are available at [https://github.com/ajain8616](https://github.com/ajain8616)
+Building practical mobile applications and turning ideas into meaningful digital experiences.
 
-- 📝 I regularly write articles on [https://developer.android.com/courses/android-basics-compose/course](https://developer.android.com/courses/android-basics-compose/course)
+<br/>
 
-- 💬 Ask me about **Android,Java,Kotlin,Web_Development,React Js etc.**
+<a href="https://github.com/ajain8616">
+  <img src="https://komarev.com/ghpvc/?username=ajain8616&label=PROFILE%20VIEWS&color=172333&style=for-the-badge" alt="Profile Views"/>
+</a>
+<a href="https://github.com/ajain8616?tab=followers">
+  <img src="https://img.shields.io/github/followers/ajain8616?label=Followers&style=for-the-badge&color=263D54" alt="GitHub Followers"/>
+</a>
 
-- 📫 How to reach me **ajain8616@gmail.com,https://www.linkedin.com/in/arihant-jain-aa2535232**
+</div>
 
-- 📄 Know about my experiences [https://github.com/ajain8616 ,https://www.linkedin.com/in/arihant-jain-aa2535232](https://github.com/ajain8616 ,https://www.linkedin.com/in/arihant-jain-aa2535232)
+---
 
-<h3 align="left">Connect with me:</h3>
+## 👨‍💻 About Me
+
+I'm a software developer from India with hands-on experience in **Android and cross-platform mobile application development**.
+
+I enjoy building applications that solve real-world problems, creating user-friendly interfaces, integrating APIs, and working with technologies that make applications more useful and reliable.
+
+I've contributed to projects across different domains, including ride booking, vehicle rental, productivity, healthcare, and mental wellness.
+
+I believe in continuous learning, practical problem-solving, and improving my development skills through real-world projects.
+
+### What I Work With
+
+- 📱 Native Android development using Kotlin and Java.
+- 🚀 Cross-platform mobile application development using Flutter and Dart.
+- 🔗 REST API integration and third-party SDK implementation.
+- 🔥 Firebase Authentication and backend services.
+- 💳 Payment gateway integration using Razorpay.
+- 📍 Location-based services and live tracking.
+- 🎨 Responsive UI development and application usability.
+
+### Current Focus
+
+- 🌱 Strengthening my knowledge of Android development, Kotlin, Java, and Flutter.
+- 🔭 Exploring and building practical mobile application projects.
+- 🧠 Learning better software architecture and development practices.
+- 👯 Open to collaborating on Android and Flutter projects.
+- 💬 Feel free to connect with me about mobile app development and programming.
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 📱 Mobile Application Development
+
 <p align="left">
-<a href="https://codepen.io/https://codepen.io/arihantjain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="https://codepen.io/arihantjain" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/arihant-jain-aa2535232" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/arihant-jain-aa2535232" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@ajain8616" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@ajain8616" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/profile/ajain8616" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/ajain8616" height="30" width="40" /></a>
-<a href="https://leetcode.com/ajain8616/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/ajain8616/" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@arihant142" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="https://www.hackerearth.com/@arihant142" height="30" width="40" /></a>
+  <a href="https://developer.android.com/"><img src="https://skillicons.dev/icons?i=android" width="45" alt="Android"/></a>
+  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" width="45" alt="Kotlin"/></a>
+  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="45" alt="Java"/></a>
+  <a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" width="45" alt="Flutter"/></a>
+  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" width="45" alt="Dart"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### 🔥 Backend & Database
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ajain8616&show_icons=true&locale=en&layout=compact" alt="ajain8616" /></p>
+<p align="left">
+  <a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" width="45" alt="Firebase"/></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB"/></a>
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js"/></a>
+  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="45" alt="Express.js"/></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ajain8616&show_icons=true&locale=en" alt="ajain8616" /></p>
+### 🌐 Web Technologies
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ajain8616&" alt="ajain8616" /></p>
+<p align="left">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/></a>
+  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap"/></a>
+</p>
+
+### ⚙️ Development Tools & Platforms
+
+<p align="left">
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/></a>
+  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="45" alt="Figma"/></a>
+  <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman"/></a>
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" width="45" alt="AWS"/></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="45" alt="Python"/></a>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Ridoo – Ride Booking & Driver Platform
+
+A Flutter-based ride-booking application designed to connect passengers with drivers through a convenient booking experience.
+
+**Key Features**
+- Ride booking and driver bidding.
+- Driver selection and seat-sharing functionality.
+- Online and cash payment options.
+- Driver registration and document verification.
+- Live location tracking.
+- Wallet management and automated deductions.
+
+**Tech Stack:** Flutter, Firebase, REST APIs, Razorpay.
+
+---
+
+### 2. Vision Pro Plus – Eye Examination Application
+
+An Android application designed to support interactive eye examinations and reading assessments.
+
+**Key Features**
+- Interactive eye examination workflows.
+- Reading assessments.
+- User response analysis.
+- Prescription recommendations.
+- Voice recognition and accessibility-focused UI.
+
+**Tech Stack:** Android, Kotlin, Firebase, XML.
+
+---
+
+### 3. VRUN – Vehicle Rental & Live Tracking
+
+An Android application focused on vehicle rental management and location tracking.
+
+**Key Features**
+- Vehicle listing and rental management.
+- Booking management.
+- User verification.
+- Live location tracking.
+- REST API integration.
+
+**Tech Stack:** Android, Kotlin, XML, REST APIs.
+
+---
+
+### 4. Let Me Focus – Productivity Application
+
+An Android productivity application designed to help users organize their daily activities and manage their time.
+
+**Key Features**
+- Daily task planning.
+- Activity organization.
+- Productivity-focused functionality.
+- Firebase-based data management.
+
+**Tech Stack:** Android, Kotlin, Firebase, XML.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ajain8616&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Arihant's GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajain8616&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=ajain8616&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+I'm always happy to connect with fellow developers, exchange ideas, learn new technologies, and explore opportunities to collaborate on meaningful projects.
+
+<p align="left">
+
+<a href="https://github.com/ajain8616">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://www.linkedin.com/in/arihant-jain-aa2535232/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.youtube.com/@ajain8616">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+
+<a href="https://leetcode.com/ajain8616/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/ajain8616">
+  <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+</a>
+
+<a href="https://www.hackerearth.com/@arihant142">
+  <img src="https://img.shields.io/badge/HackerEarth-323754?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth"/>
+</a>
+
+<a href="https://codepen.io/arihantjain">
+  <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/>
+</a>
+
+</p>
+
+📧 **Email:** ajain8616@gmail.com
+
+🌐 **Portfolio:** [Visit My Portfolio](https://arihant-myprofile.vercel.app)
+
+💻 **GitHub:** [Explore My Repositories](https://github.com/ajain8616)
+
+---
+
+<div align="center">
+
+### "Build. Learn. Improve. Repeat."
+
+*Always learning. Always building. Always improving.*
+
+Thanks for visiting my profile! ⭐
+
+</div>
