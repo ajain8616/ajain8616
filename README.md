@@ -2,7 +2,7 @@
 
 <img src="header.svg" width="100%" alt=""/>
 
-<img src="Arihant-Developer-Banner.png" width="100%" alt="Arihant Jain, Android and Flutter Developer"/>
+<img src="Arihant Jain_ Android & Flutter Developer Banner.png" width="100%" alt="Arihant Jain, Android and Flutter Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=027DFD&center=true&vCenter=true&width=600&lines=Software+Engineer;Flutter+%26+Android+Developer;Kotlin+%7C+Java+%7C+Dart;Turning+ideas+into+mobile+apps" alt="Software Engineer, Flutter and Android Developer"/>
 
